@@ -8,48 +8,48 @@ function Footer () {
               <aside className="col-md col-6">
                 <h6 className="title">Brands</h6>
                 <ul className="list-unstyled">
-                  <li> <a href="#">Adidas</a></li>
-                  <li> <a href="#">Puma</a></li>
-                  <li> <a href="#">Reebok</a></li>
-                  <li> <a href="#">Nike</a></li>
+                  <li> <span>Adidas</span></li>
+                  <li> <span>Puma</span></li>
+                  <li> <span>Reebok</span></li>
+                  <li> <span>Nike</span></li>
                 </ul>
               </aside>
               <aside className="col-md col-6">
                 <h6 className="title">Company</h6>
                 <ul className="list-unstyled">
-                  <li> <a href="#">About us</a></li>
-                  <li> <a href="#">Career</a></li>
-                  <li> <a href="#">Find a store</a></li>
-                  <li> <a href="#">Rules and terms</a></li>
-                  <li> <a href="#">Sitemap</a></li>
+                  <li> <span>About us</span></li>
+                  <li> <span>Career</span></li>
+                  <li> <span>Find a store</span></li>
+                  <li> <span>Rules and terms</span></li>
+                  <li> <span>Sitemap</span></li>
                 </ul>
               </aside>
               <aside className="col-md col-6">
                 <h6 className="title">Help</h6>
                 <ul className="list-unstyled">
-                  <li> <a href="#">Contact us</a></li>
-                  <li> <a href="#">Money refund</a></li>
-                  <li> <a href="#">Order status</a></li>
-                  <li> <a href="#">Shipping info</a></li>
-                  <li> <a href="#">Open dispute</a></li>
+                  <li> <span>Contact us</span></li>
+                  <li> <span>Money refund</span></li>
+                  <li> <span>Order status</span></li>
+                  <li> <span>Shipping info</span></li>
+                  <li> <span>Open dispute</span></li>
                 </ul>
               </aside>
               <aside className="col-md col-6">
                 <h6 className="title">Account</h6>
                 <ul className="list-unstyled">
-                  <li> <a href="#"> User Login </a></li>
-                  <li> <a href="#"> User register </a></li>
-                  <li> <a href="#"> Account Setting </a></li>
-                  <li> <a href="#"> My Orders </a></li>
+                  <li> <span> User Login </span></li>
+                  <li> <span> User register </span></li>
+                  <li> <span> Account Setting </span></li>
+                  <li> <span> My Orders </span></li>
                 </ul>
               </aside>
               <aside className="col-md">
                 <h6 className="title">Social</h6>
                 <ul className="list-unstyled">
-                  <li><a href="#"> <i className="fab fa-facebook"></i> Facebook </a></li>
-                  <li><a href="#"> <i className="fab fa-twitter"></i> Twitter </a></li>
-                  <li><a href="#"> <i className="fab fa-instagram"></i> Instagram </a></li>
-                  <li><a href="#"> <i className="fab fa-youtube"></i> Youtube </a></li>
+                  <li><span> <i className="fab fa-facebook"></i> Facebook </span></li>
+                  <li><span> <i className="fab fa-twitter"></i> Twitter </span></li>
+                  <li><span> <i className="fab fa-instagram"></i> Instagram </span></li>
+                  <li><span> <i className="fab fa-youtube"></i> Youtube </span></li>
                 </ul>
               </aside>
             </div> 
